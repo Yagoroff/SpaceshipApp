@@ -1,0 +1,50 @@
+{
+  "identifier" : "D5FF0FA2",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6444694320",
+    "_developerTeamID" : "QHP497L9XR",
+    "_lastSynchronizedDate" : 707247937.01605201
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21337243",
+      "localizations" : [
+
+      ],
+      "name" : "Monthly Pro Access",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "3.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6448844512",
+          "introductoryOffer" : null,
+          "localizations" : [
+
+          ],
+          "productID" : "eu.senla.moscowIntershipApp",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Moon Spaceship Monthly Access",
+          "subscriptionGroupID" : "21337243",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 2,
+    "minor" : 0
+  }
+}

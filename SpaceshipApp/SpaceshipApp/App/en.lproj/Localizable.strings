@@ -1,0 +1,55 @@
+/* 
+  Localizable.strings
+  SpaceshipApp
+
+  Created by Илья Калганов on 07.12.2022.
+  
+*/
+
+// StartScreen
+StartScreen.Buttons.game = "GAME";
+StartScreen.Buttons.levels = "LEVELS";
+StartScreen.Buttons.preferences = "PREFERENCES";
+StartScreen.Buttons.about = "ABOUT";
+StartScreen.Buttons.removeAds = "REMOVE \n   ADS";
+StartScreen.Buttons.moreApps = "MORE GAME";
+StartScreen.Buttons.restore = "RESTORE PURCHASES";
+StartScreen.Text.termsOfUse = "Terms of use";
+StartScreen.Text.privacyPolicy = "Privacy policy";
+StartScreen.Text.and = "&";
+
+// PauseScreen
+PauseScreen.Buttons.continue = "CONTINUE";
+PauseScreen.Buttons.retry = "RETRY";
+PauseScreen.Buttons.menu = "MENU";
+
+// Common
+Common.Alerts.errorTitle = "Error";
+Common.Alerts.errorMissingFeatureText = "Feature doesn't exist yet :(";
+Common.Alerts.internetErrorTitle = "Internet disconnected";
+
+Common.Alerts.Purchase.disabled = "Purchases are disabled in your device!";
+Common.Alerts.Purchase.restored = "You've successfully restored your purchase!";
+Common.Alerts.Purchase.purchased = "You've successfully bought this purchase!";
+Common.Alerts.Purchase.failed = "Could not complete purchase process.\nPlease try again.";
+
+Common.Comands.ok = "OK";
+Common.Comands.cancel = "Cancel";
+
+// BannerView
+BannerView.Label.level = "%@ LEVEL";
+BannerView.Label.failResult = "FAIL";
+BannerView.Label.winResult = "DONE";
+
+// LevelMapView
+LevelMapView.Label.universe = "UNIVERSE %@";
+
+// RateUsView
+RateUsView.Label.header = "Rate\nYour Experience";
+RateUsView.Buttons.sendRating = "Send";
+
+//GameScene
+GameScene.Labels.firstHint = "Hold and drag me to set my flying path";
+GameScene.Labels.secondHint = "Fuel indicator showing the power of my launch";
+GameScene.Labels.thirdHint = "Highlighted final point to land on";
+GameScene.Labels.fourthHint = "During my flight, tap on the screen to accelerate me";

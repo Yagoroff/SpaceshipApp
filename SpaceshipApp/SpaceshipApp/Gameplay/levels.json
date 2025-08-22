@@ -1,0 +1,3732 @@
+[
+    {
+        "Planets": [
+            {
+                "imageName": "planet-purple",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.7
+                },
+                "mass": 70,
+                "size": 0.003,
+                "destinationSubObject": {
+                    "destinationSafeRadius": 250,
+                    "quarterPosition": 1,
+                    "imageName": "destination-point-rocket-purple"
+                }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "StartPlanet": {
+            "imageName": "ring-dark",
+            "size": 0.0025,
+        },
+        "ThemeColor": "purple"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 0.5
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "meteorite-purple",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.45
+                },
+                "mass": 50,
+                "size": 0.0016
+            },
+            {
+                "imageName": "planet-purple",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.85
+                },
+                "mass": 70,
+                "size": 0.003,
+                "destinationSubObject": {
+                    "destinationSafeRadius": 250,
+                    "quarterPosition": 1,
+                    "imageName": "destination-point-rocket-purple"
+                }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "StartPlanet": {
+            "imageName": "contrast",
+            "size": 0.0025,
+        },
+        "ThemeColor": "purple"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.55,
+                    "y": 0.5
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "meteorite-purple",
+                "position": {
+                    "x": 0.7,
+                    "y": 0.35
+                },
+                "mass": 50,
+                "size": 0.0016
+            },
+            {
+                "imageName": "staticPlanet-purple",
+                "position": {
+                    "x": 0.25,
+                    "y": 0.55
+                },
+                "mass": 70,
+                "size": 0.0016
+            },
+            {
+            "imageName": "planet-purple",
+            "position": {
+                "x": 0.5,
+                "y": 0.8
+            },
+            "mass": 80,
+            "size": 0.003,
+            "destinationSubObject": {
+                "destinationSafeRadius": 250,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "StartPlanet": {
+            "imageName": "dark",
+            "size": 0.0025,
+        },
+        "ThemeColor": "purple"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.7
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "meteorite-purple",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                },
+                "mass": 70,
+                "size": 0.0016
+            },
+            {
+                "imageName": "staticPlanet-purple",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.9
+                },
+                "mass": 70,
+                "size": 0.0016
+            },
+            {
+            "imageName": "planet-purple",
+            "position": {
+                "x": 0.5,
+                "y": 1.3
+            },
+            "mass": 80,
+            "size": 0.003,
+            "destinationSubObject": {
+                "destinationSafeRadius": 250,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "StartPlanet": {
+            "imageName": "ring-dark",
+            "size": 0.0025,
+        },
+        "ThemeColor": "purple"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.7,
+                    "y": 0.3
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "meteorite-purple",
+                "position": {
+                    "x": 0.45,
+                    "y": 0.4
+                },
+                "mass": 50,
+                "size": 0.0016
+            },
+            {
+            "imageName": "planet-purple",
+            "position": {
+                "x": 0.15,
+                "y": 0.8
+            },
+            "mass": 80,
+            "size": 0.003,
+            "destinationSubObject": {
+                "destinationSafeRadius": 250,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 30,
+                "path": {
+                    "x": 0.15,
+                    "y": 0.5,
+                    "width": 0.5,
+                    "height": 0.02
+                }
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "contrast",
+            "size": 0.0025,
+        },
+        "ThemeColor": "purple"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.4,
+                    "y": 0.4
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticPlanet-purple",
+                "position": {
+                    "x": 0.25,
+                    "y": 0.3
+                },
+                "mass": 50,
+                "size": 0.0016
+            },
+            {
+                "imageName": "meteorite-purple",
+                "position": {
+                    "x": 0.65,
+                    "y": 0.55
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-purple",
+            "position": {
+                "x": 0.5,
+                "y": 0.8
+            },
+            "mass": 80,
+            "size": 0.003,
+            "destinationSubObject": {
+                "destinationSafeRadius": 250,
+                "quarterPosition": 2,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.22,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 40,
+                "path": {
+                    "x": 0.15,
+                    "y": 0.4,
+                    "width": 0.3,
+                    "height": 0.05
+                }
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "dark",
+            "size": 0.0025,
+        },
+        "ThemeColor": "purple"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.65,
+                    "y": 0.4
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticPlanet-purple",
+                "position": {
+                    "x": 0.8,
+                    "y": 0.3
+                },
+                "mass": 50,
+                "size": 0.0016
+            },
+            {
+                "imageName": "meteorite-purple",
+                "position": {
+                    "x": 0.55,
+                    "y": 0.55
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-purple",
+            "position": {
+                "x": 0.5,
+                "y": 0.9
+            },
+            "mass": 80,
+            "size": 0.003,
+            "destinationSubObject": {
+                "destinationSafeRadius": 250,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 60,
+                "path": {
+                    "x": 0.1,
+                    "y": 0.5,
+                    "width": 0.3,
+                    "height": 0.1
+                }
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-dark",
+            "size": 0.0025,
+        },
+        "ThemeColor": "purple"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.55,
+                    "y": 0.8
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticPlanet-purple",
+                "position": {
+                    "x": 0.8,
+                    "y": 0.5
+                },
+                "mass": 50,
+                "size": 0.0016
+            },
+            {
+                "imageName": "meteorite-purple",
+                "position": {
+                    "x": 0.25,
+                    "y": 0.8
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-purple",
+            "position": {
+                "x": 0.25,
+                "y": 1.3
+            },
+            "mass": 80,
+            "size": 0.003,
+            "destinationSubObject": {
+                "destinationSafeRadius": 250,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 60,
+                "path": {
+                    "x": 0.1,
+                    "y": 0.4,
+                    "width": 0.4,
+                    "height": 0.1
+                }
+            },
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 80,
+                "path": {
+                    "x": 0.05,
+                    "y": 1.1,
+                    "width": 0.9,
+                    "height": 0
+                }
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "contrast",
+            "size": 0.0025,
+        },
+        "ThemeColor": "purple"
+    },
+    {
+        "Planets": [
+            {
+                "imageName": "meteorite-purple",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.45
+                },
+                "mass": 50,
+                "size": 0.0016
+            },
+            {
+            "imageName": "planet-purple",
+            "position": {
+                "x": 0.6,
+                "y": 0.85
+            },
+            "mass": 80,
+            "size": 0.003,
+            "destinationSubObject": {
+                "destinationSafeRadius": 250,
+                "quarterPosition": 2,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.3
+                },
+                "size": 0.0025,
+                "imageName": "black-hole",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.6
+                },
+                "size": 0.0025,
+                "imageName": "black-hole",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "dark",
+            "size": 0.0025,
+        },
+        "ThemeColor": "purple"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.75,
+                    "y": 0.5
+                }
+            }
+        ],
+        "Planets": [            {
+                "imageName": "staticPlanet-purple",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.4
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+                "imageName": "meteorite-purple",
+                "position": {
+                    "x": 0.25,
+                    "y": 0.8
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-purple",
+            "position": {
+                "x": 0.5,
+                "y": 1.2
+            },
+            "mass": 80,
+            "size": 0.003,
+            "destinationSubObject": {
+                "destinationSafeRadius": 250,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 30,
+                "path": {
+                    "x": 0.7,
+                    "y": 0.35,
+                    "width": 0.3,
+                    "height": 0.07
+                }
+            },
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 40,
+                "path": {
+                    "x": 0.1,
+                    "y": 1,
+                    "width": 0.3,
+                    "height": 0.1
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.4,
+                    "y": 0.65
+                },
+                "size": 0.0025,
+                "imageName": "black-hole",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 1
+                },
+                "size": 0.0025,
+                "imageName": "black-hole",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-dark",
+            "size": 0.0025,
+        },
+        "ThemeColor": "purple"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.75,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 1
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+                "imageName": "meteorite-blue",
+                "position": {
+                    "x": 0.8,
+                    "y": 0.8
+                },
+                "mass": 50,
+                "size": 0.0015
+            },
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0.15,
+                    "y": 1.2
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-blue",
+            "position": {
+                "x": 0.5,
+                "y": 1.5
+            },
+            "mass": 80,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.0025,
+                "imageName": "dynamicSatellite",
+                "speed": 50,
+                "path": {
+                    "x": 0,
+                    "y": 0.65,
+                    "width": 0.6,
+                    "height": 0.05
+                }
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "blue"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.47,
+                    "y": 1.1
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticSaturn",
+                "position": {
+                    "x": 0.35,
+                    "y": 0.4
+                },
+                "mass": 70,
+                "size": 0.0025
+            },
+            {
+                "imageName": "meteorite-blue",
+                "position": {
+                    "x": 0.55,
+                    "y": 0.8
+                },
+                "mass": 50,
+                "size": 0.0015
+            },
+            {
+                "imageName": "meteorite-blue",
+                "position": {
+                    "x": 0.7,
+                    "y": 1.2
+                },
+                "mass": 50,
+                "size": 0.0015
+            },
+            {
+            "imageName": "planet-blue",
+            "position": {
+                "x": 0.35,
+                "y": 1.4
+            },
+            "mass": 80,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.0025,
+                "imageName": "dynamicSatellite",
+                "speed": 50,
+                "path": {
+                    "x": 0.6,
+                    "y": 0.4,
+                    "width": 0.5,
+                    "height": 0.2
+                }
+            },
+            {
+                "size": 0.002,
+                "imageName": "dynamicUFO",
+                "speed": 70,
+                "path": {
+                    "x": 0,
+                    "y": 1.25,
+                    "width": 1.1,
+                    "height": 0.05
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.35,
+                    "y": 0.6
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.75,
+                    "y": 1
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "blue"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 0.9
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.25,
+                    "y": 0.4
+                },
+                "mass": 80,
+                "size": 0.002
+            },
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0.6,
+                    "y": 0.8
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.7,
+                    "y": 1.1
+                },
+                "mass": 0,
+                "size": 0.0017
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.4,
+                    "y": 1.25
+                },
+                "mass": 0,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-blue",
+            "position": {
+                "x": 0.55,
+                "y": 1.4
+            },
+            "mass": 50,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 3,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 20,
+                "path": {
+                    "x": -0.5,
+                    "y": 0.6,
+                    "width": 2,
+                    "height": 0
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.65,
+                    "y": 0.4
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 1.65
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "blue"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.6,
+                    "y": 0.8
+                }
+            },
+            {
+                "position": {
+                    "x": 0.45,
+                    "y": 1.35
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.6,
+                    "y": 0.25
+                },
+                "mass": 80,
+                "size": 0.002
+            },
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0.25,
+                    "y": 0.8
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.3,
+                    "y": 1
+                },
+                "mass": 0,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-blue",
+            "position": {
+                "x": 0.3,
+                "y": 1.5
+            },
+            "mass": 50,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.2,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 20,
+                "path": {
+                    "x": 0.55,
+                    "y": 0.55,
+                    "width": 0.7,
+                    "height": 0.02
+                }
+            },
+            {
+                "size": 0.0015,
+                "imageName": "staticSpaceStone",
+                "speed": 20,
+                "path": {
+                    "x": -0.1,
+                    "y": 1.3,
+                    "width": 0.6,
+                    "height": 0.02
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.65,
+                    "y": 0.4
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.25,
+                    "y": 0.55
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.25,
+                    "y": 1.2
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.9,
+                    "y": 1.25
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "blue"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.52,
+                    "y": 1.6
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.27,
+                    "y": 0.5
+                },
+                "mass": 80,
+                "size": 0.002
+            },
+            {
+                "imageName": "meteorite-blue",
+                "position": {
+                    "x": 0.62,
+                    "y": 1.0
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.45,
+                    "y": 1.1
+                },
+                "mass": 0,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-blue",
+            "position": {
+                "x": 0.45,
+                "y": 1.75
+            },
+            "mass": 50,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.37,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.002,
+                "imageName": "staticSpaceStone",
+                "speed": 40,
+                "path": {
+                    "x": 0.55,
+                    "y": 0.35,
+                    "width": 0.6,
+                    "height": 0.02
+                }
+            },
+            {
+                "size": 0.002,
+                "imageName": "dynamicUFO",
+                "speed": 20,
+                "path": {
+                    "x": 0.1,
+                    "y": 0.7,
+                    "width": 0.5,
+                    "height": 0.02
+                }
+            },
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 70,
+                "path": {
+                    "x": -0.1,
+                    "y": 1.6,
+                    "width": 1.2,
+                    "height": 0.02
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.16,
+                    "y": 0.3
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.9,
+                    "y": 0.85
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.25,
+                    "y": 0.95
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.75,
+                    "y": 1.4
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "blue"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.25,
+                    "y": 1.8
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.85,
+                    "y": 0.35
+                },
+                "mass": 50,
+                "size": 0.0014
+            },
+            {
+                "imageName": "meteorite-blue",
+                "position": {
+                    "x": 0.2,
+                    "y": 0.45
+                },
+                "mass": 70,
+                "size": 0.0018
+            },
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0.8,
+                    "y": 1.1
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+                "imageName": "meteorite-blue",
+                "position": {
+                    "x": 0.07,
+                    "y": 1.6
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.12,
+                    "y": 1
+                },
+                "mass": 0,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-blue",
+            "position": {
+                "x": 0.1,
+                "y": 1.9
+            },
+            "mass": 50,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.6,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 40,
+                "path": {
+                    "x": -0.1,
+                    "y": 0.35,
+                    "width": 0.7,
+                    "height": 0.02
+                }
+            },
+            {
+                "size": 0.0022,
+                "imageName": "dynamicUFO",
+                "speed": 30,
+                "path": {
+                    "x": 0.1,
+                    "y": 0.9,
+                    "width": 0.5,
+                    "height": 0.02
+                }
+            },
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 70,
+                "path": {
+                    "x": 0.4,
+                    "y": 1.6,
+                    "width": 0.8,
+                    "height": 0.02
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.3,
+                    "y": 0.6
+                },
+                "size": 0.0022,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.7,
+                    "y": 0.75
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.75,
+                    "y": 1.35
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 1.35
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "blue"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 1.75
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.2,
+                    "y": 0.6
+                },
+                "mass": 50,
+                "size": 0.0018
+            },
+            {
+                "imageName": "meteorite-blue",
+                "position": {
+                    "x": 0.6,
+                    "y": 0.9
+                },
+                "mass": 50,
+                "size": 0.0014
+            },
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0.6,
+                    "y": 1.3
+                },
+                "mass": 50,
+                "size": 0.0014
+            },
+            {
+                "imageName": "staticSaturn",
+                "position": {
+                    "x": 0.45,
+                    "y": 1.65
+                },
+                "mass": 80,
+                "size": 0.003
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.3
+                },
+                "mass": 0,
+                "size": 0.002
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.25,
+                    "y": 1.3
+                },
+                "mass": 0,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-blue",
+            "position": {
+                "x": 0.45,
+                "y": 2
+            },
+            "mass": 50,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-blue",
+                "speed": 60,
+                "path": {
+                    "x": 0.5,
+                    "y": 0.6,
+                    "width": 0.7,
+                    "height": 0.05
+                }
+            },
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 30,
+                "path": {
+                    "x": 0,
+                    "y": 1.8,
+                    "width": 1,
+                    "height": 0.02
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.85,
+                    "y": 0.3
+                },
+                "size": 0.0022,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.2,
+                    "y": 0.4
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 1.1
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 1.45
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "blue"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.4,
+                    "y": 1.6
+                }
+            },
+            {
+                "position": {
+                    "x": 1,
+                    "y": 0.8
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.65,
+                    "y": 0.5
+                },
+                "mass": 90,
+                "size": 0.0022
+            },
+            {
+                "imageName": "meteorite-blue",
+                "position": {
+                    "x": 0.2,
+                    "y": 0.9
+                },
+                "mass": 50,
+                "size": 0.0014
+            },
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0.5,
+                    "y": 1.4
+                },
+                "mass": 150,
+                "size": 0.004
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.5,
+                    "y": 1.15
+                },
+                "mass": 0,
+                "size": 0.0023
+            },
+            {
+            "imageName": "planet-blue",
+            "position": {
+                "x": 0.5,
+                "y": 2
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 3,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 60,
+                "path": {
+                    "x": -0.1,
+                    "y": 0.3,
+                    "width": 1.2,
+                    "height": 0.05
+                }
+            },
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-blue",
+                "speed": 120,
+                "path": {
+                    "x": -0.1,
+                    "y": 0.7,
+                    "width": 1.2,
+                    "height": 0.05
+                }
+            },
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 30,
+                "path": {
+                    "x": 0,
+                    "y": 1.8,
+                    "width": 1,
+                    "height": 0.02
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 1
+                },
+                "size": 0.002,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.9,
+                    "y": 1.5
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 1.3
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.3,
+                    "y": 2.2
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "blue"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.35,
+                    "y": 0.65
+                }
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 1.5
+                }
+            }
+        ],
+        "Planets": [            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.4
+                },
+                "mass": 90,
+                "size": 0.0024
+            },
+            {
+                "imageName": "meteorite-blue",
+                "position": {
+                    "x": 0,
+                    "y": 1.2
+                },
+                "mass": 70,
+                "size": 0.0018
+            },
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0.4,
+                    "y": 1.5
+                },
+                "mass": 120,
+                "size": 0.0026
+            },
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0,
+                    "y": 1.9
+                },
+                "mass": 90,
+                "size": 0.0026
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.6,
+                    "y": 1.2
+                },
+                "mass": 0,
+                "size": 0.0023
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.74,
+                    "y": 1.9
+                },
+                "mass": 0,
+                "size": 0.0023
+            },
+            {
+            "imageName": "planet-blue",
+            "position": {
+                "x": 0,
+                "y": 2.2
+            },
+            "mass": 80,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.85,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 60,
+                "path": {
+                    "x": -0.4,
+                    "y": 0.4,
+                    "width": 0.7,
+                    "height": 0.05
+                }
+            },
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-blue",
+                "speed": 120,
+                "path": {
+                    "x": -0.1,
+                    "y": 1.35,
+                    "width": 1.2,
+                    "height": 0.05
+                }
+            },
+            {
+                "size": 0.0017,
+                "imageName": "dynamicSatellite",
+                "speed": 60,
+                "path": {
+                    "x": -0.25,
+                    "y": 2,
+                    "width": 1.5,
+                    "height": 0.02
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.55,
+                    "y": 0.8
+                },
+                "size": 0.002,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 1
+                },
+                "size": 0.002,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "blue"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.2,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 1.25
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                },
+                "mass": 90,
+                "size": 0.0022
+            },
+            {
+                "imageName": "meteorite-blue",
+                "position": {
+                    "x": 0,
+                    "y": 0.8
+                },
+                "mass": 80,
+                "size": 0.0017
+            },
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0.7,
+                    "y": 1.2
+                },
+                "mass": 100,
+                "size": 0.0025
+            },
+            {
+                "imageName": "staticPlanet-blue",
+                "position": {
+                    "x": 0.5,
+                    "y": 2
+                },
+                "mass": 100,
+                "size": 0.0025
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.4,
+                    "y": 1.55
+                },
+                "mass": 0,
+                "size": 0.0023
+            },
+            {
+                "imageName": "alien-blue",
+                "position": {
+                    "x": 0.05,
+                    "y": 2.1
+                },
+                "mass": 0,
+                "size": 0.003
+            },
+            {
+            "imageName": "planet-blue",
+            "position": {
+                "x": 0,
+                "y": 2.7
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-purple"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.1,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-blue",
+                "speed": 120,
+                "path": {
+                    "x": -0.1,
+                    "y": 0.35,
+                    "width": 1.2,
+                    "height": 0.3
+                }
+            },
+            {
+                "size": 0.0017,
+                "imageName": "dynamicSatellite",
+                "speed": 60,
+                "path": {
+                    "x": -0.5,
+                    "y": 1.15,
+                    "width": 1,
+                    "height": 0.02
+                }
+            },
+            {
+                "size": 0.0014,
+                "imageName": "dynamicSatellite2",
+                "speed": 70,
+                "path": {
+                    "x": 0,
+                    "y": 2.35,
+                    "width": 1,
+                    "height": 0.01
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.2,
+                    "y": 1.4
+                },
+                "size": 0.002,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.9,
+                    "y": 1.75
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.4,
+                    "y": 2.2
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 2.5
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-blue-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "blue"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.3,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.55,
+                    "y": 1.4
+                }
+            },
+            {
+                "position": {
+                    "x": 0.85,
+                    "y": 2.47
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.35
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.9,
+                    "y": 1
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.6,
+                    "y": 2.4
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.2,
+                    "y": 1.4
+                },
+                "mass": 100,
+                "size": 0.0025
+            },
+            {
+                "imageName": "alien-green",
+                "position": {
+                    "x": 0.85,
+                    "y": 0.4
+                },
+                "mass": 0,
+                "size": 0.0023
+            },
+            {
+                "imageName": "alien-green",
+                "position": {
+                    "x": 0.2,
+                    "y": 1.6
+                },
+                "mass": 0,
+                "size": 0.0023
+            },
+            {
+            "imageName": "planet-green",
+            "position": {
+                "x": 0.3,
+                "y": 3
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 2,
+                "imageName": "destination-point-rocket-green"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 70,
+                "path": {
+                    "x": -0.2,
+                    "y": 0.7,
+                    "width": 0.8,
+                    "height": 0.3
+                }
+            },
+            {
+                "size": 0.0014,
+                "imageName": "dynamicSatellite2",
+                "speed": 70,
+                "path": {
+                    "x": 0.4,
+                    "y": 1.3,
+                    "width": 1,
+                    "height": 0.1
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.6
+                },
+                "size": 0.002,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 1.1
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.9,
+                    "y": 1.8
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.9,
+                    "y": 2.3
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.3,
+                    "y": 2.05
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 2.65
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "green"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.55,
+                    "y": 0.75
+                }
+            },
+            {
+                "position": {
+                    "x": 0.55,
+                    "y": 1.4
+                }
+            },
+            {
+                "position": {
+                    "x": 0.35,
+                    "y": 2.8
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.9,
+                    "y": 0.55
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.15,
+                    "y": 0.6
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.3,
+                    "y": 1.2
+                },
+                "mass": 200,
+                "size": 0.0045
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.6,
+                    "y": 2.85
+                },
+                "mass": 120,
+                "size": 0.002
+            },
+            {
+                "imageName": "alien-green",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.3
+                },
+                "mass": 0,
+                "size": 0.0017
+            },
+            {
+                "imageName": "alien-green",
+                "position": {
+                    "x": 0.25,
+                    "y": 0.9
+                },
+                "mass": 0,
+                "size": 0.002
+            },
+            {
+            "imageName": "planet-green",
+            "position": {
+                "x": 0.2,
+                "y": 3.1
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 220,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-green"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.15,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.9,
+                    "y": 0.25
+                },
+                "size": 0.002,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 0.34
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.7,
+                    "y": 1
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 1.2
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.2,
+                    "y": 1.4
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 2.65
+                },
+                "size": 0.0025,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "green"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.45,
+                    "y": 0.75
+                }
+            },
+            {
+                "position": {
+                    "x": 0.65,
+                    "y": 1.65
+                }
+            },
+            {
+                "position": {
+                    "x": 0.35,
+                    "y": 2.6
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.9,
+                    "y": 0.4
+                },
+                "mass": 100,
+                "size": 0.0023
+            },
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.22,
+                    "y": 0.7
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.95,
+                    "y": 1.5
+                },
+                "mass": 100,
+                "size": 0.0023
+            },
+            {
+                "imageName": "staticSaturn",
+                "position": {
+                    "x": 0.5,
+                    "y": 1.8
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.65,
+                    "y": 2.7
+                },
+                "mass": 70,
+                "size": 0.002
+            },
+            {
+                "imageName": "alien-green",
+                "position": {
+                    "x": 0.2,
+                    "y": 1.5
+                },
+                "mass": 0,
+                "size": 0.0017
+            },
+            {
+            "imageName": "planet-green",
+            "position": {
+                "x": 0.8,
+                "y": 3.4
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 220,
+                "quarterPosition": 2,
+                "imageName": "destination-point-rocket-green"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.002,
+                "imageName": "dynamicSatellite",
+                "speed": 70,
+                "path": {
+                    "x": -0.4,
+                    "y": 0.4,
+                    "width": 1.0,
+                    "height": 0.1
+                }
+            },
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-green",
+                "speed": 120,
+                "path": {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "width": 0.2,
+                    "height": 0.7
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.3,
+                    "y": 0.95
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.65,
+                    "y": 1.25
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.65,
+                    "y": 2.3
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.45,
+                    "y": 2.5
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "green"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.45,
+                    "y": 1.75
+                }
+            },
+            {
+                "position": {
+                    "x": 0.25,
+                    "y": 3.2
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.65,
+                    "y": 0.4
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.45,
+                    "y": 0.7
+                },
+                "mass": 100,
+                "size": 0.0023
+            },
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.4,
+                    "y": 1.6
+                },
+                "mass": 120,
+                "size": 0.003
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.4,
+                    "y": 3.4
+                },
+                "mass": 90,
+                "size": 0.003
+            },
+            {
+                "imageName": "alien-green",
+                "position": {
+                    "x": 0.1,
+                    "y": 0.7
+                },
+                "mass": 0,
+                "size": 0.0023
+            },
+            {
+                "imageName": "alien-green",
+                "position": {
+                    "x": 0.1,
+                    "y": 2.5
+                },
+                "mass": 0,
+                "size": 0.0017
+            },
+            {
+            "imageName": "planet-green",
+            "position": {
+                "x": 0,
+                "y": 3.7
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 220,
+                "quarterPosition": 2,
+                "imageName": "destination-point-rocket-green"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.8,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.003,
+                "imageName": "comet",
+                "speed": 120,
+                "path": {
+                    "x": -0.2,
+                    "y": 0.55,
+                    "width": 1.4,
+                    "height": 0.05
+                }
+            },
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-green",
+                "speed": 120,
+                "path": {
+                    "x": 0.8,
+                    "y": 0.5,
+                    "width": 0.2,
+                    "height": 0.7
+                }
+            },
+            {
+                "size": 0.0014,
+                "imageName": "dynamicSatellite2",
+                "speed": 70,
+                "path": {
+                    "x": -0.5,
+                    "y": 3.3,
+                    "width": 0.7,
+                    "height": 0.1
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0,
+                    "y": 0.3
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 2.4
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.35,
+                    "y": 0.95
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.75,
+                    "y": 1.8
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 1.7
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.85,
+                    "y": 3.3
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "green"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.3,
+                    "y": 1.1
+                }
+            },
+            {
+                "position": {
+                    "x": 0.45,
+                    "y": 2.3
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.85,
+                    "y": 0.35
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.25,
+                    "y": 0.6
+                },
+                "mass": 100,
+                "size": 0.0023
+            },
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.55,
+                    "y": 1.1
+                },
+                "mass": 120,
+                "size": 0.003
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.5,
+                    "y": 2
+                },
+                "mass": 90,
+                "size": 0.003
+            },
+            {
+                "imageName": "staticSaturn",
+                "position": {
+                    "x": 0.4,
+                    "y": 3.05
+                },
+                "mass": 85,
+                "size": 0.0027
+            },
+            {
+                "imageName": "alien-green",
+                "position": {
+                    "x": 0.8,
+                    "y": 0.6
+                },
+                "mass": 0,
+                "size": 0.0017
+            },
+            {
+                "imageName": "staticUFO",
+                "position": {
+                    "x": 0.05,
+                    "y": 2.85
+                },
+                "mass": 0,
+                "size": 0.0035
+            },
+            {
+            "imageName": "planet-green",
+            "position": {
+                "x": 0.75,
+                "y": 3.75
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 3,
+                "imageName": "destination-point-rocket-green"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.25,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-green",
+                "speed": 100,
+                "path": {
+                    "x": -0.2,
+                    "y": 0.7,
+                    "width": 1.4,
+                    "height": 0.1
+                }
+            },
+            {
+                "size": 0.0014,
+                "imageName": "dynamicSatellite2",
+                "speed": 70,
+                "path": {
+                    "x": -0.2,
+                    "y": 2.33,
+                    "width": 0.6,
+                    "height": 0.05
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.55,
+                    "y": 1.4
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.12,
+                    "y": 2.1
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.9,
+                    "y": 2.33
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.15,
+                    "y": 3.2
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 3.08
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.3,
+                    "y": 4
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "green"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.9
+                }
+            },
+            {
+                "position": {
+                    "x": 0.45,
+                    "y": 2.05
+                }
+            }
+        ],
+        "Planets": [            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.35
+                },
+                "mass": 100,
+                "size": 0.002
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.5,
+                    "y": 0.7
+                },
+                "mass": 100,
+                "size": 0.0023
+            },
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.5,
+                    "y": 1.05
+                },
+                "mass": 100,
+                "size": 0.0023
+            },
+            {
+            "imageName": "planet-green",
+            "position": {
+                "x": 0.75,
+                "y": 2
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 3,
+                "imageName": "destination-point-rocket-green"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-green",
+                "speed": 200,
+                "path": {
+                    "x": -0.5,
+                    "y": 0.55,
+                    "width": 2,
+                    "height": 0
+                }
+            },
+            {
+                "size": 0.0025,
+                "imageName": "dynamicUFO",
+                "speed": 70,
+                "path": {
+                    "x": -0.4,
+                    "y": 0.9,
+                    "width": 1.8,
+                    "height": 0
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.75,
+                    "y": 1.2
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.12,
+                    "y": 2.1
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "green"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.22,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.83
+                }
+            },
+            {
+                "position": {
+                    "x": 0.45,
+                    "y": 1.5
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.6,
+                    "y": 0.35
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.55,
+                    "y": 0.6
+                },
+                "mass": 100,
+                "size": 0.0023
+            },
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.47,
+                    "y": 1.35
+                },
+                "mass": 100,
+                "size": 0.0023
+            },
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.8,
+                    "y": 2.7
+                },
+                "mass": 250,
+                "size": 0.0027
+            },
+            {
+            "imageName": "planet-green",
+            "position": {
+                "x": 0.75,
+                "y": 3
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 2,
+                "imageName": "destination-point-rocket-green"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-green",
+                "speed": 120,
+                "path": {
+                    "x": 0.8,
+                    "y": 0.35,
+                    "width": 0.3,
+                    "height": 0.7
+                }
+            },
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 70,
+                "path": {
+                    "x": -0.3,
+                    "y": 0.3,
+                    "width": 0.7,
+                    "height": 0.1
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 1,
+                    "y": 0.2
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 0.7
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.17,
+                    "y": 1
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.9,
+                    "y": 1.4
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 1.45
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.95,
+                    "y": 2.5
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "green"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.4,
+                    "y": 1.5
+                }
+            },
+            {
+                "position": {
+                    "x": 0.45,
+                    "y": 2.5
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.75,
+                    "y": 0.9
+                },
+                "mass": 70,
+                "size": 0.0017
+            },
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.15,
+                    "y": 1.3
+                },
+                "mass": 200,
+                "size": 0.004
+            },
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.65,
+                    "y": 1.7
+                },
+                "mass": 100,
+                "size": 0.0021
+            },
+            {
+                "imageName": "staticSaturn",
+                "position": {
+                    "x": 0.95,
+                    "y": 2.6
+                },
+                "mass": 200,
+                "size": 0.0035
+            },
+            {
+                "imageName": "staticUFO",
+                "position": {
+                    "x": 0.2,
+                    "y": 0.8
+                },
+                "mass": 0,
+                "size": 0.0035
+            },
+            {
+                "imageName": "alien-green",
+                "position": {
+                    "x": 0.1,
+                    "y": 2.4
+                },
+                "mass": 0,
+                "size": 0.0023
+            },
+            {
+            "imageName": "planet-green",
+            "position": {
+                "x": 0.9,
+                "y": 3
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 2,
+                "imageName": "destination-point-rocket-green"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.5,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.002,
+                "imageName": "staticSpaceStone",
+                "speed": 40,
+                "path": {
+                    "x": -0.2,
+                    "y": 0.4,
+                    "width": 1.4,
+                    "height": 0.2
+                }
+            },
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 100,
+                "path": {
+                    "x": -0.1,
+                    "y": 1.15,
+                    "width": 1.2,
+                    "height": 0
+                }
+            },
+            {
+                "size": 0.0025,
+                "imageName": "dynamicSatellite",
+                "speed": 30,
+                "path": {
+                    "x": -0.1,
+                    "y": 2.5,
+                    "width": 0.7,
+                    "height": 0.1
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.1,
+                    "y": 1.9
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.65,
+                    "y": 2.3
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.95,
+                    "y": 2.8
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.2,
+                    "y": 2.8
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "green"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.6,
+                    "y": 1.83
+                }
+            },
+            {
+                "position": {
+                    "x": 0.45,
+                    "y": 2.53
+                }
+            }
+        ],
+        "Planets": [
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.9,
+                    "y": 0.5
+                },
+                "mass": 100,
+                "size": 0.002
+            },
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0,
+                    "y": 0.9
+                },
+                "mass": 200,
+                "size": 0.0035
+            },
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.65,
+                    "y": 1.7
+                },
+                "mass": 100,
+                "size": 0.0021
+            },
+            {
+                "imageName": "staticSaturn",
+                "position": {
+                    "x": 0.3,
+                    "y": 2.4
+                },
+                "mass": 100,
+                "size": 0.0025
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.65,
+                    "y": 2.7
+                },
+                "mass": 100,
+                "size": 0.0025
+            },
+            {
+                "imageName": "alien-green",
+                "position": {
+                    "x": 0.75,
+                    "y": 0.9
+                },
+                "mass": 0,
+                "size": 0.004
+            },
+            {
+            "imageName": "planet-green",
+            "position": {
+                "x": 0.6,
+                "y": 3.2
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 1,
+                "imageName": "destination-point-rocket-green"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.75,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-green",
+                "speed": 200,
+                "path": {
+                    "x": 0,
+                    "y": 0.65,
+                    "width": 1,
+                    "height": 0.1
+                }
+            },
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 70,
+                "path": {
+                    "x": 0.15,
+                    "y": 1.2,
+                    "width": 0.7,
+                    "height": 0.3
+                }
+            },
+            {
+                "size": 0.0024,
+                "imageName": "dynamicUFO",
+                "speed": 100,
+                "path": {
+                    "x": 0.05,
+                    "y": 1.9,
+                    "width": 0.9,
+                    "height": 0.3
+                }
+            },
+            {
+                "size": 0.0024,
+                "imageName": "dynamicSatellite",
+                "speed": 100,
+                "path": {
+                    "x": -0.2,
+                    "y": 3,
+                    "width": 1.4,
+                    "height": 0
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": -0.2,
+                    "y": 1.15
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.15,
+                    "y": 1.7
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.9,
+                    "y": 1.85
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.2,
+                    "y": 2.55
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.8,
+                    "y": 2.4
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.3,
+                    "y": 3.2
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "green"
+    },
+    {
+        "Stars": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            }
+        ],
+        "Planets": [            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0,
+                    "y": 0.6
+                },
+                "mass": 250,
+                "size": 0.005
+            },
+            {
+                "imageName": "meteorite-green",
+                "position": {
+                    "x": 0.9,
+                    "y": 0.4
+                },
+                "mass": 200,
+                "size": 0.005
+            },
+            {
+                "imageName": "staticEarth",
+                "position": {
+                    "x": 0.5,
+                    "y": 1.4
+                },
+                "mass": 200,
+                "size": 0.004
+            },
+            {
+                "imageName": "staticSaturn",
+                "position": {
+                    "x": 0.1,
+                    "y": 2
+                },
+                "mass": 200,
+                "size": 0.005
+            },
+            {
+                "imageName": "staticPlanet-green",
+                "position": {
+                    "x": 0.8,
+                    "y": 2.5
+                },
+                "mass": 250,
+                "size": 0.005
+            },
+            {
+                "imageName": "staticUFO",
+                "position": {
+                    "x": 0.8,
+                    "y": 0.7
+                },
+                "mass": 0,
+                "size": 0.004
+            },
+            {
+            "imageName": "planet-green",
+            "position": {
+                "x": 0.65,
+                "y": 3.1
+            },
+            "mass": 70,
+            "size": 0.002,
+            "destinationSubObject": {
+                "destinationSafeRadius": 160,
+                "quarterPosition": 3,
+                "imageName": "destination-point-rocket-green"
+            }
+            }
+        ],
+        "Rocket": {
+            "position": {
+                "x": 0.3,
+                "y": 0.13
+            },
+            "scale": 0.0022
+        },
+        "HitObjects": [
+            {
+                "size": 0.003,
+                "imageName": "dynamicRocket-green",
+                "speed": 500,
+                "path": {
+                    "x": 0,
+                    "y": 0.9,
+                    "width": 1,
+                    "height": 0.1
+                }
+            },
+            {
+                "size": 0.0015,
+                "imageName": "dynamicSatellite2",
+                "speed": 300,
+                "path": {
+                    "x": 0.15,
+                    "y": 1.6,
+                    "width": 0.7,
+                    "height": 0.2
+                }
+            },
+            {
+                "size": 0.0024,
+                "imageName": "dynamicUFO",
+                "speed": 300,
+                "path": {
+                    "x": 0.6,
+                    "y": 1.9,
+                    "width": 0.6,
+                    "height": 0.3
+                }
+            },
+            {
+                "size": 0.0024,
+                "imageName": "dynamicSatellite",
+                "speed": 300,
+                "path": {
+                    "x": -0.2,
+                    "y": 2.8,
+                    "width": 1.4,
+                    "height": 0.1
+                }
+            }
+        ],
+        "BlackHoles": [
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": -0.15
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-1",
+                "isRandomTeleportAppearing": false
+            },
+            {
+                "position": {
+                    "x": 0.5,
+                    "y": 3.3
+                },
+                "size": 0.0018,
+                "imageName": "black-hole-green-2",
+                "isRandomTeleportAppearing": false
+            }
+        ],
+        "StartPlanet": {
+            "imageName": "ring-light",
+            "size": 0.0025,
+        },
+        "ThemeColor": "green"
+    },
+]

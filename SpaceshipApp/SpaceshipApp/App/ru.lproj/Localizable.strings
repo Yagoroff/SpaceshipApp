@@ -1,0 +1,55 @@
+/* 
+  Localizable.strings
+  SpaceshipApp
+
+  Created by Илья Калганов on 07.12.2022.
+  
+*/
+
+// StartScreen
+StartScreen.Buttons.game = "ИГРА";
+StartScreen.Buttons.levels = "УРОВНИ";
+StartScreen.Buttons.preferences = "НАСТРОЙКИ";
+StartScreen.Buttons.about = "О НАС";
+StartScreen.Buttons.removeAds = "УБРАТЬ \nРЕКЛАМУ";
+StartScreen.Buttons.restore = "ВОССТАНОВИТЬ ПОКУПКИ";
+StartScreen.Text.termsOfUse = "Условия пользования";
+StartScreen.Buttons.moreApps = "БОЛЬШЕ \nИГР";
+StartScreen.Text.privacyPolicy = "Политика конфиденциальности";
+StartScreen.Text.and = "и";
+
+// PauseScreen
+PauseScreen.Buttons.continue = "ПРОДОЛЖИТЬ";
+PauseScreen.Buttons.retry = "ЗАНОВО";
+PauseScreen.Buttons.menu = "МЕНЮ";
+
+// Common
+Common.Alerts.errorTitle = "Ошибка";
+Common.Alerts.errorMissingFeatureText = "Фичи еще нет :[";
+Common.Alerts.internetErrorTitle = "Интернет-соединение потеряно";
+
+Common.Alerts.Purchase.disabled = "Покупки отключены на вашем устройстве!";
+Common.Alerts.Purchase.restored = "Вы успешно восстановили покупку!";
+Common.Alerts.Purchase.purchased = "Покупка успешно совершена!";
+Common.Alerts.Purchase.failed = "Не удалось завершить процесс покупки.\nПожалуйста, повторите попытку.";
+
+Common.Comands.ok = "OK";
+Common.Comands.cancel = "Отмена";
+
+// BannerView
+BannerView.Label.level = "%@ УРОВЕНЬ";
+BannerView.Label.failResult = "ПОРАЖЕНИЕ";
+BannerView.Label.winResult = "УСПЕХ";
+
+// LevelMapView
+LevelMapView.Label.universe = "ВСЕЛЕННАЯ %@";
+
+// RateUsView
+RateUsView.Label.header = "Оцените\nнаше приложение";
+RateUsView.Buttons.sendRating = "Отправить";
+
+//GameScene
+GameScene.Labels.firstHint = "Держи и тащи меня, чтобы я проложил траекторию полета";
+GameScene.Labels.secondHint = "Индикатор расхода топлива, показывающий мощность моего запуска";
+GameScene.Labels.thirdHint = "Подсвеченная конечная точка для моего приземления";
+GameScene.Labels.fourthHint = "Во время моего полета нажми на экран, чтобы ускорить меня";
